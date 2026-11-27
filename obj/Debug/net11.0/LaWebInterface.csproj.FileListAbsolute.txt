@@ -1,0 +1,17 @@
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.AssemblyInfoInputs.cache
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.AssemblyInfo.cs
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.csproj.CoreCompileInputs.cache
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.sourcelink.json
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface.deps.json
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface.runtimeconfig.json
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface.runtimeconfig.dev.json
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface.dll
+/Users/rkpc/Documents/VSCode/LaWebInterface/bin/Debug/net11.0/LaWebInterface.pdb
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.dll
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/refint/LaWebInterface.dll
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.pdb
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInterface.genruntimeconfig.cache
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/ref/LaWebInterface.dll
+/Users/rkpc/Documents/VSCode/LaWebInterface/obj/Debug/net11.0/LaWebInt.49C03A54.Up2Date
