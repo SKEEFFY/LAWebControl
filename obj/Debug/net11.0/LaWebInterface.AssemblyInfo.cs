@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LaWebInterface")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da100373ae6ae6ba43bee8eb81b9de6f088844d2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14fa5c691f41c35e8beadfba6b9a6a279afeec67")]
 [assembly: System.Reflection.AssemblyProductAttribute("LaWebInterface")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LaWebInterface")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

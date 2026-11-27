@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "bkzt6dhCngk=",
+  "dgSpecHash": "NJOecXI4rL8=",
   "success": true,
   "projectFilePath": "/Users/rkpc/Documents/VSCode/LaWebInterface/LaWebInterface.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/rkpc/.nuget/packages/microsoft.extensions.dependencyinjection/11.0.0/microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512"
+  ],
   "logs": []
 }
