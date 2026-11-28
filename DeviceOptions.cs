@@ -1,4 +1,5 @@
 public sealed record DeviceOptions(
+    string Name,
     string Ip,
     string? User = "admin",
     string? Password = "rest",
